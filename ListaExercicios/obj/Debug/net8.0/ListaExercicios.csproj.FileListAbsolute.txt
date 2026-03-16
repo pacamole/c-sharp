@@ -1,0 +1,14 @@
+C:\Users\mathe\OneDrive\Documentos\6.Projetos\faculdade\top-esp-sistemas\Csharp\ListaExercicios\bin\Debug\net8.0\ListaExercicios.exe
+C:\Users\mathe\OneDrive\Documentos\6.Projetos\faculdade\top-esp-sistemas\Csharp\ListaExercicios\bin\Debug\net8.0\ListaExercicios.deps.json
+C:\Users\mathe\OneDrive\Documentos\6.Projetos\faculdade\top-esp-sistemas\Csharp\ListaExercicios\bin\Debug\net8.0\ListaExercicios.runtimeconfig.json
+C:\Users\mathe\OneDrive\Documentos\6.Projetos\faculdade\top-esp-sistemas\Csharp\ListaExercicios\bin\Debug\net8.0\ListaExercicios.dll
+C:\Users\mathe\OneDrive\Documentos\6.Projetos\faculdade\top-esp-sistemas\Csharp\ListaExercicios\bin\Debug\net8.0\ListaExercicios.pdb
+C:\Users\mathe\OneDrive\Documentos\6.Projetos\faculdade\top-esp-sistemas\Csharp\ListaExercicios\obj\Debug\net8.0\ListaExercicios.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mathe\OneDrive\Documentos\6.Projetos\faculdade\top-esp-sistemas\Csharp\ListaExercicios\obj\Debug\net8.0\ListaExercicios.AssemblyInfoInputs.cache
+C:\Users\mathe\OneDrive\Documentos\6.Projetos\faculdade\top-esp-sistemas\Csharp\ListaExercicios\obj\Debug\net8.0\ListaExercicios.AssemblyInfo.cs
+C:\Users\mathe\OneDrive\Documentos\6.Projetos\faculdade\top-esp-sistemas\Csharp\ListaExercicios\obj\Debug\net8.0\ListaExercicios.csproj.CoreCompileInputs.cache
+C:\Users\mathe\OneDrive\Documentos\6.Projetos\faculdade\top-esp-sistemas\Csharp\ListaExercicios\obj\Debug\net8.0\ListaExercicios.dll
+C:\Users\mathe\OneDrive\Documentos\6.Projetos\faculdade\top-esp-sistemas\Csharp\ListaExercicios\obj\Debug\net8.0\refint\ListaExercicios.dll
+C:\Users\mathe\OneDrive\Documentos\6.Projetos\faculdade\top-esp-sistemas\Csharp\ListaExercicios\obj\Debug\net8.0\ListaExercicios.pdb
+C:\Users\mathe\OneDrive\Documentos\6.Projetos\faculdade\top-esp-sistemas\Csharp\ListaExercicios\obj\Debug\net8.0\ListaExercicios.genruntimeconfig.cache
+C:\Users\mathe\OneDrive\Documentos\6.Projetos\faculdade\top-esp-sistemas\Csharp\ListaExercicios\obj\Debug\net8.0\ref\ListaExercicios.dll
