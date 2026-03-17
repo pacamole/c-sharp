@@ -317,11 +317,15 @@ class Program
             return;
         }
 
-        for (int i = 0; proximo < limiteFibonacci; i++)
+        for (int i = 0; atual < limiteFibonacci; i++)
         {
-            if (i <= 1)
+            if (i == 0)
             {
-                proximo = i;
+                proximo = anterior;
+            }
+            else if (i == 1)
+            {
+                proximo = atual;
             }
             else
             {
@@ -331,6 +335,10 @@ class Program
             }
 
             Console.WriteLine($"{proximo}");
+            if (atual + anterior >= limiteFibonacci)
+            {
+                break;
+            }
         }
 
         return;
