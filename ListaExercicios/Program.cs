@@ -1,4 +1,6 @@
-﻿class Program
+﻿using System.Globalization;
+
+class Program
 {
     static string[] exercicios = {
        "\n1) Escrever um algoritmo que receba a altura e a largura de um retângulo e calcule a sua área.\n",
@@ -109,7 +111,25 @@
                 Console.Clear();
                 Console.WriteLine(exercicios[5]);
 
-                Ex06();
+                Console.WriteLine("Digite o tipo de ordenação que deseja (1 ou 2)");
+                string tipoOrdenacao = Console.ReadLine() ?? "";
+
+                Console.WriteLine();
+
+                if (tipoOrdenacao == "1")
+                {
+                    Ex06a();
+                }
+                else if (tipoOrdenacao == "2")
+                {
+                    Ex06b();
+                }
+                else
+                {
+                    Console.WriteLine("Escreva um valor correto");
+                    break;
+                }
+
                 finalizar();
 
                 break;
@@ -167,7 +187,6 @@
 
         return;
     }
-
 
     static void Ex02(string valorStr)
     // Crie um algoritmo que permita fazer três conversões monetárias. O algoritmo deve receber o valor em real (R$) e apresentar os valores convertidos em:
@@ -318,32 +337,67 @@
     }
 
 
-    static void Ex06()
+    static void Ex06a()
     // Desenvolver um algoritmo para receber 1000 valores automaticamente dentro de um vetor e ordenar do menor para o maior.
     // 1. Desenvolver o algoritmo de ordenação (Bubble Sort);
-    // 2. Utilizar uma função em C# para ordenação;
-    {
 
+    {
         // PASSO A PASSO para resolução
         // 1 - Criar um vetor de valores inteiros com N posições
-        // 2 - Criar um laço de repetição para percorrer o vetor
-        // 3 - Atribuir um valor aleatório para cada posição
-        // 4 - Imprimir o vetor sem ordenação
-        // 5 - Cria rum laço de repetição para percorrer o vetor
-        // 6 - Comparar a posição atual com a próxima
-        // 7 - Trocar os valores
-        // 8 - Repetir o processo até ordenar o vetor
 
         int[] vetor = new int[50];
 
         for (int i = 0; i < vetor.Length; i++)
         {
-            vetor[i] = new Random().Next();
+            vetor[i] = new Random().Next(1000);
         }
+
+
+        bool troca = false;
+        do
+        {
+            troca = false;
+            for (int i = 0; i < vetor.Length - 1; i++)
+            {
+                int atual = vetor[i];
+                int proximo = vetor[i + 1];
+
+                if (atual > proximo)
+                {
+                    troca = true;
+                    // proximo = atual;
+                    // atual = proximo;
+                    // 
+                    // i | atual | proximo
+                    // 1 |   16  |   14
+                    // 2 |   16  |   16
+
+                    int auxiliar = atual;
+                    vetor[i] = proximo;
+                    vetor[i + 1] = auxiliar;
+
+                    // i | atual | proximo | auxiliar
+                    // 1 |  16   |   14    |   16
+                    // 2 |  14   |   16    |   16
+                }
+            }
+        } while (troca == true);
 
         foreach (var valor in vetor)
         {
             Console.WriteLine($"- {valor}");
+        }
+    }
+
+    static void Ex06b()
+    // Desenvolver um algoritmo para receber 1000 valores automaticamente dentro de um vetor e ordenar do menor para o maior.
+    // 2. Utilizar uma função em C# para ordenação;
+    {
+        int[] vetor = new int[50];
+
+        for (int i = 0; i < vetor.Length; i++)
+        {
+            vetor[i] = new Random().Next(1000);
         }
 
         Array.Sort(vetor);

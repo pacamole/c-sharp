@@ -12,3 +12,4 @@ C:\Users\mathe\OneDrive\Documentos\6.Projetos\faculdade\top-esp-sistemas\Csharp\
 C:\Users\mathe\OneDrive\Documentos\6.Projetos\faculdade\top-esp-sistemas\Csharp\ListaExercicios\obj\Debug\net8.0\ListaExercicios.pdb
 C:\Users\mathe\OneDrive\Documentos\6.Projetos\faculdade\top-esp-sistemas\Csharp\ListaExercicios\obj\Debug\net8.0\ListaExercicios.genruntimeconfig.cache
 C:\Users\mathe\OneDrive\Documentos\6.Projetos\faculdade\top-esp-sistemas\Csharp\ListaExercicios\obj\Debug\net8.0\ref\ListaExercicios.dll
+C:\Users\mathe\OneDrive\Documentos\6.Projetos\faculdade\top-esp-sistemas\Csharp\ListaExercicios\obj\Debug\net8.0\ListaExercicios.sourcelink.json
